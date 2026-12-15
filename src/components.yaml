@@ -233,6 +233,15 @@ components:
         telefoonnummer:
           $ref: '#/components/schemas/Telefoonnummer'
     codeOnderwerp:
+      description: |
+        1. Kennismaking = Eerste contact, organisatie, personeelsbehoefte en mogelijkheden voor leerbanen leren kennen.
+        2. Relatiebeheer = Bestaande relatie onderhouden, ontwikkelingen bespreken en samenwerking met werkgevers en leerbedrijven versterken.
+        3. Vacaturebespreking = Concrete vacatures, leerbanen, personeelsvraag of toekomstige behoefte bespreken.
+        4. Kandidaatbemiddeling = Kandidaten voorstellen, matches bespreken of plaatsingen op vacatures en leerbanen voorbereiden.
+        5. Plaatsing & nazorg = Lopende plaatsingen en leerbanen evalueren, begeleiding en eventuele knelpunten bespreken.
+        6. Advisering = Werkgever adviseren over inclusief werkgeverschap, subsidies, regelingen, opleidingsmogelijkheden, inzet van scholing en ondersteuningsmogelijkheden.
+        7. Praktijkleren mbo = Werkgever adviseren over praktijkleren in het mbo, beschikbaarheid en kwaliteit van leerbanen, opleidingsmogelijkheden en begeleiding van studenten.
+        8. Erkenning leerbedrijf = Contact over het aanvragen, beoordelen, verlenen, herbeoordelen of behouden van een erkenning als leerbedrijf.
       enum:
       - 1
       - 2
@@ -240,8 +249,17 @@ components:
       - 4
       - 5
       - 6
+      - 7
+      - 8
       type: integer
     codeSoort:
+      description: |
+        1. Online
+        2. Bezoek
+        3. Telefoon
+        4. E-mail
+        5. Event
+        6. Social Media
       enum:
       - 1
       - 2
@@ -251,10 +269,16 @@ components:
       - 6
       type: integer
     codeSoortAfspraken:
+      description: |
+        1. Geen afspraken
+        2. Lokale afspraken
+        3. Regionale afspraken
+        4. Landelijke afspraken
       enum:
       - 1
       - 2
       - 3
+      - 4
       type: integer
     NummerKvk:
       example: '12345678'
