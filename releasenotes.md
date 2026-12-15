@@ -1,3 +1,13 @@
+# Releasenotes VUM Koppelvlak specificaties v3.1.1
+
+De waardelijsten voor Werkgeverscontactmomenten zijn bijgewerkt in de contracten voor Bron en Bemiddelaar:
+
+- `codeOnderwerp`: acht onderwerpen (codes 1 t/m 8), inclusief Praktijkleren mbo en Erkenning leerbedrijf.
+- `codeSoort`: zes contactkanalen (codes 1 t/m 6).
+- `codeSoortAfspraken`: geen, lokale, regionale of landelijke afspraken (codes 1 t/m 4).
+
+De codes blijven gehele getallen. De versieheaders `X-VUM-berichtVersie` en `API-Version` blijven `3.0.0`.
+
 # Releasenotes VUM Koppelvlak specificaties v3.1.0
 
 Versie 3.1.0 van de VUM Koppelvlak specificaties voegt een nieuw koppelvlak toe voor **Werkgeverscontactmomenten** en werkt de servergegevens van alle koppelvlakken bij.
